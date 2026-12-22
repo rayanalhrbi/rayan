@@ -1,4 +1,4 @@
-# Grade Calculator
+# Grade Calculator - Main Version
 
 A simple python program that asks for the student name and marks, then calculates the average and the letter grade (A, B, C, D, F).
 
@@ -9,4 +9,4 @@ A simple python program that asks for the student name and marks, then calculate
 ## How to run
 1. Open the project in PyCharm
 2. Right click main.py and choose Run
-3. Enter the student name, number of subjects and the marks3
+3. Enter the student name, number of subjects and the marks
