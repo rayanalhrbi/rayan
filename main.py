@@ -3,7 +3,11 @@ from grades import calculate_average, get_letter
 print("=== Grade Calculator ===")
 
 name = input("Student name: ")
+
 count = int(input("How many subjects? "))
+while count <= 0:
+    print("Please enter a number greater than zero.")
+    count = int(input("How many subjects? "))
 
 marks = []
 for i in range(count):
