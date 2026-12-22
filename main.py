@@ -4,18 +4,26 @@ print("=== Grade Calculator ===")
 
 name = input("Student name: ")
 
-count = int(input("How many subjects? "))
-while count <= 0:
-    print("Please enter a number greater than zero.")
-    count = int(input("How many subjects? "))
+while True:
+    try:
+        count = int(input("How many subjects? "))
+        if count > 0:
+            break
+        print("Please enter a number greater than zero.")
+    except ValueError:
+        print("Please enter a valid number.")
 
 marks = []
 for i in range(count):
-    mark = float(input("Mark for subject " + str(i + 1) + ": "))
-    while mark < 0 or mark > 100:
-        print("Mark must be between 0 and 100.")
-        mark = float(input("Mark for subject " + str(i + 1) + ": "))
-    marks.append(mark)
+    while True:
+        try:
+            mark = float(input("Mark for subject " + str(i + 1) + ": "))
+            if 0 <= mark <= 100:
+                marks.append(mark)
+                break
+            print("Mark must be between 0 and 100.")
+        except ValueError:
+            print("Please enter a valid number.")
 
 average = calculate_average(marks)
 letter = get_letter(average)
