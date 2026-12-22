@@ -12,6 +12,9 @@ while count <= 0:
 marks = []
 for i in range(count):
     mark = float(input("Mark for subject " + str(i + 1) + ": "))
+    while mark < 0 or mark > 100:
+        print("Mark must be between 0 and 100.")
+        mark = float(input("Mark for subject " + str(i + 1) + ": "))
     marks.append(mark)
 
 average = calculate_average(marks)
